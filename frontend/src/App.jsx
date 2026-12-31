@@ -1,17 +1,16 @@
-import React, { useState } from "react";
 import {
-  TrendingUp,
+  BarChart3,
+  Lock,
   MessageSquare,
+  Mic,
+  PieChart,
   Play,
+  Send,
   ShieldCheck,
   Sparkles,
-  Send,
-  Mic,
-  BarChart3,
-  PieChart,
   Zap,
-  Lock,
 } from "lucide-react";
+import { useState } from "react";
 import Dashboard from "./Dashboard";
 
 const SAMPLE_PROMPTS = [
@@ -50,9 +49,11 @@ export default function App() {
       {/* Navbar */}
       <header className="relative z-20 max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
         <div className="flex items-center gap-2.5">
-          <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#38BDF8]/20 to-[#10B981]/20 border border-[#2DD4BF]/30 flex items-center justify-center">
-            <TrendingUp className="w-5 h-5 text-[#2DD4BF]" />
-          </div>
+          <img
+            src="/finora-logo.png"
+            alt="Finora"
+            className="w-9 h-9 rounded-xl object-contain"
+          />
           <span className="text-xl font-bold tracking-tight">Finora</span>
         </div>
 
@@ -154,9 +155,11 @@ export default function App() {
           {/* Main Chat Card */}
           <div className="rounded-2xl bg-[#111C2D]/85 backdrop-blur-xl border border-[#1F2D42] p-5 shadow-2xl shadow-black/50">
             <div className="flex items-center gap-3 pb-4 border-b border-[#1F2D42]">
-              <div className="w-9 h-9 rounded-lg bg-[#172235] border border-[#2DD4BF]/30 flex items-center justify-center">
-                <TrendingUp className="w-5 h-5 text-[#2DD4BF]" />
-              </div>
+              <img
+                src="/finora-logo.png"
+                alt="Finora"
+                className="w-9 h-9 rounded-lg object-contain"
+              />
               <div>
                 <h3 className="text-sm font-semibold text-white">
                   Finora AI Assistant

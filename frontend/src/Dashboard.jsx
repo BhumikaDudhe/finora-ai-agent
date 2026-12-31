@@ -8,7 +8,6 @@ import {
   Send,
   ShieldCheck,
   Sparkles,
-  TrendingUp,
 } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import ReactMarkdown from "react-markdown";
@@ -137,9 +136,11 @@ export default function Dashboard({ onBack, initialPrompt = "" }) {
       <aside className="hidden md:flex w-64 flex-col bg-[#0F172A] border-r border-[#1F2D42] p-4">
         <div className="flex items-center justify-between mb-6">
           <div className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-[#38BDF8]/20 to-[#10B981]/20 border border-[#2DD4BF]/30 flex items-center justify-center">
-              <TrendingUp className="w-4 h-4 text-[#2DD4BF]" />
-            </div>
+            <img
+              src="/finora-logo.png"
+              alt="Finora"
+              className="w-8 h-8 rounded-lg object-contain"
+            />
             <span className="font-bold text-lg tracking-tight">Finora</span>
           </div>
           <button
