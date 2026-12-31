@@ -24,7 +24,10 @@ app = FastAPI(title="Finora AI Agent API", lifespan=lifespan)
 # Allow React (Vite) frontend to talk to this backend
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=[
+    "http://localhost:5173",
+    "https://finora-ai-agent.vercel.app",
+],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
